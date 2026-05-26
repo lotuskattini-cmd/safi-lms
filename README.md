@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SAFI LMS — Clickable Prototype
 
-## Getting Started
+High-fidelity employee training prototype for **SAFI Desserts**.
 
-First, run the development server:
+> **Learn. Grow. Serve Excellence.**
+
+## Quick Start
 
 ```bash
+cd safi-lms
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Demo Flow
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. **Login** — Use "Continue as trainee" for instant dashboard access, or sign in to experience onboarding.
+2. **Manager demo** — Click "Demo: Manager Portal" on the login screen.
+3. **Language** — Toggle **EN / عربي** (RTL) from the sidebar or mobile header.
 
-## Learn More
+## Screens
 
-To learn more about Next.js, take a look at the following resources:
+| Screen | Route |
+|--------|-------|
+| Login | `/login` |
+| Onboarding | `/onboarding` |
+| Dashboard | `/dashboard` |
+| Training Library | `/library` |
+| Course Experience | `/course/[id]` |
+| Quiz | `/quiz/[id]` |
+| Certificates | `/certificates` |
+| Progress | `/progress` |
+| Profile & Gamification | `/profile` |
+| SAFI Coach (AI) | `/coach` |
+| Manager Portal | `/manager` |
+| Content Management | `/admin` |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Stack
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Next.js 16 · TypeScript · Tailwind CSS v4
+- Framer Motion · Recharts · Lucide Icons
+- Static mock data (no backend)
 
-## Deploy on Vercel
+## Brand
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Deep Chocolate `#4B2E2A`
+- Turquoise `#2EC4C7`
+- Cream `#FFF7EF`
+- Soft Gold accents
